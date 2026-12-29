@@ -10,13 +10,17 @@ AxioVast builds foundational mathematical software designed to eliminate floatin
 
 - **Math-First Compilation:** Mathematical expressions, computational graphs and AI models are analyzed, transformed and optimized before and during execution, rather than blindly lowered into numerical kernels.
 
-- **On-the-Fly Mathematical Optimization:** Discovers mathematical relationships, invariants, equivalent representations and more economical execution paths while calculating.
+- **On-the-Fly Mathematical Optimization:** Discovers mathematical relationships, invariants, dependencies, equivalent representations and more economical execution paths while calculating. The objective is to eliminate unnecessary computation, not merely perform it faster.
 
-- **Persistent Mathematical Knowledge:** Retains, verifies, indexes and reuses mathematical discoveries across calculations, applications and cooperative computing resources.
+- **Persistent Mathematical Knowledge:** Retains, verifies, indexes and reuses mathematical discoveries, proofs and equivalent representations across calculations, applications and cooperative computing resources.
 
-- **Hardware-Aligned Execution:** Designed for joint optimization of mathematics, memory, data movement and parallel execution across CPUs, GPUs, unified-memory architectures and distributed computing environments.
+- **Hardware-Agnostic Execution:** One native mathematical execution architecture designed to accommodate CPUs, diverse GPU architectures, specialized accelerators, unified-memory systems and distributed workers without duplicating the underlying mathematics.
 
-- **Mathematical Integrity:** Preserves domain restrictions, assumptions, branch conditions and proof obligations throughout transformation and execution.
+- **Joint Execution Optimization:** Mathematics, computational dependencies, memory residency, data movement, processing resources and parallel execution are optimized together across heterogeneous computing environments.
+
+- **Cooperative Mathematical Computing:** Enables computing resources to share mathematical knowledge, coordinate dependent workloads and reuse verified results rather than independently rediscovering or recomputing them.
+
+- **Mathematical Integrity:** Preserves domain restrictions, assumptions, branch conditions and proof obligations throughout transformation and execution. Accuracy first, speed second, compression third.
 
 ---
 
